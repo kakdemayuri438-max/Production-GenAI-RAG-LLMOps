@@ -7,3 +7,5 @@ sentence-transformers
 faiss-cpu
 pypdf
 python-dotenv
+langchain-huggingface
+langchain-core
