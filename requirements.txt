@@ -3,9 +3,8 @@ uvicorn
 langchain
 langchain-groq
 langchain-community
-sentence-transformers
+langchain-core
+fastembed
 faiss-cpu
 pypdf
 python-dotenv
-langchain-huggingface
-langchain-core
