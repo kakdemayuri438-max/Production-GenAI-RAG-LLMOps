@@ -14,7 +14,7 @@ def format_docs(docs):
 
 def get_rag_chain():
     embeddings = FastEmbedEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
-    vector_db = FAISS.load_local("faiss_index", embeddings, allow_dangerous_deserialization=True)
+    vector_db = FAISS.load_local(".", embeddings, allow_dangerous_deserialization=True)
     retriever = vector_db.as_retriever(search_kwargs={"k": 3})
 
     llm = ChatGroq(model_name="openai/gpt-oss-120b", temperature=0.1)
